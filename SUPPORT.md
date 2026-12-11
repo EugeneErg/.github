@@ -42,6 +42,10 @@ only by the package's own migrations), and the text of exception messages are no
   the notes of its release — for whoever needs to stay on one version. The first LTS of every package is its major
   current when this policy was published (December 2026).
 
+The 12 months and the LTS hold for the majors current when this policy was published and those after them; a major
+already followed by another then keeps the 6 months of a previous major. The readme of every package lists its
+supported versions with their dates.
+
 A fix is released as a patch of the latest minor of a supported major.
 
 ## PHP and frameworks
