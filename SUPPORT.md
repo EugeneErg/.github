@@ -1,0 +1,47 @@
+# Support
+
+The packages here are made and kept by one maintainer, in the open, without a paid plan. This is what you can
+count on.
+
+## Asking and reporting
+
+- **A bug, or a question**: an issue in the repository of the package concerned, with the versions (`composer show
+  eugene-erg/*`), PHP, and the smallest input that shows it.
+- **A vulnerability**: not an issue — see the [security policy](SECURITY.md).
+- Answers come as time allows: there is no response time guaranteed. A bug with a failing test, or a pull request
+  that fixes it with one, is looked at first.
+
+## Versions
+
+Releases follow [Semantic Versioning](https://semver.org):
+
+- **Patch** (x.y.**Z**): fixes only. Upgrade without reading anything.
+- **Minor** (x.**Y**.0): new features, nothing removed or changed in what is public. A part to be removed is marked
+  `@deprecated` first, with what replaces it, in a minor release before the major that removes it.
+- **Major** (**X**.0.0): changes of what is public. Changes that break are collected and released together, not one
+  major for each; the readme of the package says how to upgrade (an "Upgrading to X" section).
+
+What is public: the classes, interfaces, methods and constants not marked `@internal`, configuration keys, command
+names and options, and the files a package writes. Classes marked `@internal`, the layout of the tables (changed
+only by the package's own migrations), and the text of exception messages are not.
+
+## Which versions get fixes
+
+| | Bug fixes | Security fixes |
+|---|---|---|
+| The current major (its latest minor) | ✅ | ✅ |
+| The previous major | — | ✅ for 6 months after the next major is released |
+| Older | — | — |
+
+A fix is released as a patch of the latest minor of a supported major.
+
+## PHP and frameworks
+
+- A package supports the PHP versions in its `composer.json`, every one checked in CI.
+- Support for a PHP version, or a framework version, is dropped only in a major release, and not before the PHP
+  version (or the framework version) stops getting security fixes itself.
+
+## Quality
+
+Every package is checked in CI on each PHP version it supports: PHPStan at its strictest level (with the strict and
+deprecation rules), Laravel Pint, and its tests, with line coverage kept at 100%.
