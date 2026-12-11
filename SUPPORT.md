@@ -30,8 +30,17 @@ only by the package's own migrations), and the text of exception messages are no
 | | Bug fixes | Security fixes |
 |---|---|---|
 | The current major (its latest minor) | ✅ | ✅ |
-| The previous major | — | ✅ for 6 months after the next major is released |
+| The previous major | — | for 6 months after the next major is released |
+| An LTS major | until the next major, as any | for **2 years** from its release, whatever comes after it |
 | Older | — | — |
+
+- **Every major lives at least 12 months**: it gets security fixes for 12 months from its release at the least,
+  even if the next major comes sooner.
+- **A new major comes no sooner than 6 months after the previous one** of the same package: changes that break are
+  collected and wait for it.
+- **LTS (long-term support)**: once a year, the current major of a package is declared LTS — in its readme and in
+  the notes of its release — for whoever needs to stay on one version. The first LTS of every package is its major
+  current when this policy was published (December 2026).
 
 A fix is released as a patch of the latest minor of a supported major.
 
