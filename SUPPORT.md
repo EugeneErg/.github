@@ -40,7 +40,11 @@ only by the package's own migrations), and the text of exception messages are no
   collected and wait for it.
 - **LTS (long-term support)**: once a year, the current major of a package is declared LTS — in its readme and in
   the notes of its release — for whoever needs to stay on one version. The first LTS of every package is its major
-  current when this policy was published (December 2026).
+  current at the end of December 2026.
+
+The packages of the ICU i18n translator took one more major in December 2026, sooner than the 6 months, to change
+what is public before others depend on it: `icu-i18n-translator` 5 and the packages released for it. These majors are
+their first LTS; the ones before get security fixes for the 12 months.
 
 The 12 months and the LTS hold for the majors current when this policy was published and those after them; a major
 already followed by another then keeps the 6 months of a previous major. The readme of every package lists its
